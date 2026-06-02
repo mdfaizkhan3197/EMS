@@ -1,0 +1,15 @@
+from django.contrib import admin
+
+from .models import (
+    Employee,
+    Department,
+    Attendance,
+    Leave,
+    Payroll
+)
+
+admin.site.register(Employee)
+admin.site.register(Department)
+admin.site.register(Attendance)
+admin.site.register(Leave)
+admin.site.register(Payroll)
